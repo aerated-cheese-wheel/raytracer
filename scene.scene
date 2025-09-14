@@ -1,0 +1,5 @@
+# spheres: x y z radius r g b reflect
+sphere 0 -1 -5 1 0.1 0.2 0.8 0.2
+sphere 2 0 -6 1 0.8 0.1 0.1 0.5
+sphere -2 0.5 -6.5 1.2 0.1 0.8 0.1 0.1
+plane 0 -1 0 0 1 0 0.8 0.8 0.0 0.0
