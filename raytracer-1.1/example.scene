@@ -1,0 +1,25 @@
+camera {
+    pos 0, 0, 5
+    lookat 0, 0, 0
+    fov 60
+}
+
+light {
+    pos 5, 5, -2
+    color 1,1,1
+    intensity 0.8
+}
+
+eyeball_veins [
+    cylinder {
+        pos 8, -3, 1
+        size 1.5, 9
+        mat red
+    }
+    intersect(90):
+        cylinder {
+            pos 7, 4, 1
+            size 1.5, 9
+            mat red
+        }
+]

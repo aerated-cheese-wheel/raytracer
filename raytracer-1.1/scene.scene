@@ -1,0 +1,11 @@
+material blue_mat 0.1 0.2 0.8 0.2 1.0 0.0
+material red_mat 0.8 0.1 0.1 0.5 1.0 0.0
+material green_mat 0.1 0.8 0.1 0.1 1.0 0.0
+material yellow_plane 0.8 0.8 0.0 0.0 1.0 0.0
+
+sphere 0 -1 -5 1 blue_mat
+sphere 2 0 -6 1 red_mat
+sphere -2 0.5 -6.5 1.2 green_mat
+plane 0 1 0 1 yellow_plane
+
+light point -5 5 -5 1.0 1.0 1.0
